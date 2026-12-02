@@ -829,6 +829,7 @@ Where things stand, honestly assessed.
 - [Awesome Embodied AI](https://github.com/haoranD/Awesome-Embodied-AI)
 - [robotics-coursework](https://github.com/mithi/robotics-coursework) — where to learn robotics online
 - [PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics) — algorithms with readable code
+- 📝 [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) — bilingual robotics references connecting hardware, software, models, datasets and benchmarks. 🆓
 
 **Engineering & embedded**
 - [Awesome Embedded](https://github.com/nhivp/Awesome-Embedded) · [Awesome Embedded Rust](https://github.com/rust-embedded/awesome-embedded-rust)
