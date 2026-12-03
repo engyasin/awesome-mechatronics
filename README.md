@@ -303,6 +303,7 @@ The idea that the body itself performs computation — that a well-designed grip
 | [Simscape](https://www.mathworks.com/products/simscape.html) | Multi-domain sim | 💵 | The commercial equivalent, tightly coupled to Simulink |
 | [Blender](https://www.blender.org/) | 3D modelling | 🆓 | Not CAD, but the standard for robot visual meshes and rendering |
 | [PrusaSlicer](https://www.prusa3d.com/prusaslicer/) / [OrcaSlicer](https://github.com/SoftFever/OrcaSlicer) | Slicers | 🆓 | Printed robot parts: print orientation determines layer-direction strength |
+| [Modeloop](https://modeloop.app/examples/inverted-pendulum) | Control modelling and simulation | 🆓 free tier | Simulate a cart-pole in the browser, tune its controller and generate C for embedded targets |
 
 ### 3.5 Practical mechanical checklist for mechatronic builds 🧪
 
