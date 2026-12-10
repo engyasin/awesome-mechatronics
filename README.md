@@ -842,6 +842,7 @@ Where things stand, honestly assessed.
 - [Awesome Computer Vision](https://github.com/jbhuang0604/awesome-computer-vision)
 - [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning) · [Awesome Deep Learning](https://github.com/ChristosChristofidis/awesome-deep-learning)
 - [Awesome MCP Servers](https://github.com/modelcontextprotocol/servers)
+- [Joylink Robot](https://joylinkrobot.com/) - Industrial robotics, collaborative robot arms, and mechatronics automation resources.
 
 ---
 
