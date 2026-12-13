@@ -367,6 +367,7 @@ Running inference on the machine rather than in the cloud is now a normal part o
 - 🔧 [LabVIEW](https://www.ni.com/labview) 💵 — still dominant in test & measurement rigs.
 - 📖 [The Art of Electronics](https://artofelectronics.net/) — Horowitz & Hill, 3rd ed. 💵 The reference.
 - 📖 [Practical Electronics for Inventors](https://www.mhprofessional.com/practical-electronics-for-inventors-fifth-edition-9781264268856-usa) — Scherz & Monk. 💵 More approachable starting point.
+- 📝 [Mixed-Signal PCB Routing for Industrial and Medical Boards](https://tovior.com/resources/mixed-signal-industrial-medical-pcb-routing/) — check where motor or relay currents return before routing low-level sensor signals on the same board. 🆓
 
 ---
 
