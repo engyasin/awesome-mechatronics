@@ -725,6 +725,7 @@ Ordered by difficulty. Each one teaches something the previous one couldn't.
 - 🧪 [Robotics Backend](https://roboticsbackend.com/) 🆓/💵 — practical ROS 2 tutorials
 - 🧪 [James Bruton](https://www.youtube.com/@jamesbruton) 🆓 — mechanical-first robot builds; excellent for design intuition
 - 🧪 [Skyentific](https://www.youtube.com/@Skyentific) 🆓 — actuator and mechanism design deep-dives
+- 🧪 [Offline Machine Event Review with Node-RED](https://github.com/freezweb/maschinenmeldungen-lernen/tree/main/node-red-machine-events) 🆓 — Anesda Nord's German-language exercise imports a flow to review synthetic machine messages for repeats and conflicts; it connects to no machine or ERP.
 
 ---
 
