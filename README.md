@@ -725,6 +725,7 @@ Ordered by difficulty. Each one teaches something the previous one couldn't.
 - 🧪 [Robotics Backend](https://roboticsbackend.com/) 🆓/💵 — practical ROS 2 tutorials
 - 🧪 [James Bruton](https://www.youtube.com/@jamesbruton) 🆓 — mechanical-first robot builds; excellent for design intuition
 - 🧪 [Skyentific](https://www.youtube.com/@Skyentific) 🆓 — actuator and mechanism design deep-dives
+- 🧪 [Four Motors, One Slider](https://www.blackravenai.com/apps/circuit-quest/warm-ups/four-motors/) 🆓 — predict which motor controllers receive a command as a simulated potentiometer reading crosses each 256-count boundary.
 
 ---
 
